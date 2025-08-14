@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "sideScroller",
+			"Path": "..\\Source\\sideScroller.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "sideScrollerEditor",
+			"Path": "..\\Source\\sideScrollerEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

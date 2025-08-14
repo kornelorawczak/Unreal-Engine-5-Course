@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\kornel\\documents\\unreal projects\\sidescroller\\source\\sidescroller\\sidescroller.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\kornel\\documents\\unreal projects\\sidescroller\\intermediate\\build\\win64\\x64\\sidescrollereditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\kornel\\documents\\unreal projects\\sidescroller\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\sidescroller\\definitions.sidescroller.h",
+            "c:\\users\\kornel\\documents\\unreal projects\\sidescroller\\source\\sidescroller\\sidescroller.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

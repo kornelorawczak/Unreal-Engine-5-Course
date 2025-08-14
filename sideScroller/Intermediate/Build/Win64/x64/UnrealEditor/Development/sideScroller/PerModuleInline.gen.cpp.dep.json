@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\kornel\\documents\\unreal projects\\sidescroller\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\sidescroller\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\kornel\\documents\\unreal projects\\sidescroller\\intermediate\\build\\win64\\x64\\sidescrollereditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\kornel\\documents\\unreal projects\\sidescroller\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\sidescroller\\definitions.sidescroller.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

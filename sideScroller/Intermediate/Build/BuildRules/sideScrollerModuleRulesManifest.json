@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\Kornel\\Documents\\Unreal Projects\\sideScroller\\Source\\sideScroller\\sideScroller.Build.cs",
+		"C:\\Users\\Kornel\\Documents\\Unreal Projects\\sideScroller\\Source\\sideScroller.Target.cs",
+		"C:\\Users\\Kornel\\Documents\\Unreal Projects\\sideScroller\\Source\\sideScrollerEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.3"
+}
