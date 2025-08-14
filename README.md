@@ -7,17 +7,17 @@ Each project focuses on different gameplay mechanics, level design techniques, a
 
 ## 📂 Projects Overview
 
-### 🚗 RacingGame
+### 🧩 Tetris3D
 **Description:**  
-A dynamic racing experience featuring:
-- **Handcrafted racing track** with unique curves and elevation changes.
-- **Time trial challenges** with checkpoints and lap tracking.
-- **Realistic driving model** with manually fine-tuned physics and handling.
+An innovative take on the classic Tetris, redesigned in **three dimensions**:
+- **Fully 3D gameplay**, allowing movement in all directions.
+- **Advanced block rotation mechanics** offering new strategic possibilities.
+- Expansion of the original Tetris concept into a spatial puzzle experience.
 
 **Key Features:**
-- Custom-designed racecourse optimized for competitive gameplay.
-- Checkpoint system ensuring correct lap validation.
-- Adjustable vehicle physics for realistic driving feel.
+- Ability to translate pieces along multiple axes.
+- Unique rotation system adapted for 3D space.
+- Increased depth and complexity compared to the classic game.
 
 ---
 
@@ -32,6 +32,20 @@ A side-scrolling adventure with action elements, featuring:
 - Engaging level layouts encouraging exploration and skillful movement.
 - Variety of enemies with unique attack patterns.
 - Smooth and responsive player movement system.
+
+---
+
+### 🚗 RacingGame
+**Description:**  
+A dynamic racing experience featuring:
+- **Handcrafted racing track** with unique curves and elevation changes.
+- **Time trial challenges** with checkpoints and lap tracking.
+- **Realistic driving model** with manually fine-tuned physics and handling.
+
+**Key Features:**
+- Custom-designed racecourse optimized for competitive gameplay.
+- Checkpoint system ensuring correct lap validation.
+- Adjustable vehicle physics for realistic driving feel.
 
 ---
 
